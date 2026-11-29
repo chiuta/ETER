@@ -13,6 +13,7 @@ for (const m of anchors) {
 }
 ok("există legături externe auditate", n >= 8, n);
 ok("legăturile către aplicațiile surori (INDICATIV, QSO) sunt prezente", html.includes("chiuta.github.io/INDICATIV/") && html.includes("chiuta.github.io/apps/QSO/"));
+ok("legătura către ANTENA (antena.chiuta.ro) este prezentă în «Ecosistemul radio»", html.includes('href="https://antena.chiuta.ro/" target="_blank" rel="noopener">ANTENA'));
 const scripts = [...html.matchAll(/<script(?![^>]*\bsrc=)(?![^>]*type="application\/json")[^>]*>([\s\S]*?)<\/script>/g)].map(m => m[1]).join("\n");
 ok("scripturile nu folosesc fetch/XMLHttpRequest/sendBeacon către http(s)", !/fetch\(\s*['"`]https?:/.test(scripts) && !/XMLHttpRequest|sendBeacon/.test(scripts));
 ok("CSP interzice conexiuni (connect-src 'none' sau default-src 'none' fără connect-src extern)", /default-src 'none'/.test(html) && !/connect-src[^;"]*https?:/.test(html));
