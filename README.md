@@ -91,7 +91,7 @@ Download `index.html` and open it in a browser. Almost everything works without 
 
 ## Licence
 
-MIT — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). The third-party libraries included in the file keep their own licences (e.g. the QR code generator by Kazuhiko Arase, MIT).
+Apache-2.0 — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). The third-party libraries included in the file keep their own licences (e.g. the QR code generator by Kazuhiko Arase, Apache-2.0).
 
 ## Author
 

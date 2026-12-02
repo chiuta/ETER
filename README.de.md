@@ -78,7 +78,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Fast alles funktioni
 
 ## Lizenz
 
-MIT — siehe die Datei `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Die in die Datei eingebundenen Drittbibliotheken behalten ihre eigenen Lizenzen (z. B. der QR-Code-Generator von Kazuhiko Arase, MIT).
+Apache-2.0 — siehe die Datei `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Die in die Datei eingebundenen Drittbibliotheken behalten ihre eigenen Lizenzen (z. B. der QR-Code-Generator von Kazuhiko Arase, Apache-2.0).
 
 ## Autor
 

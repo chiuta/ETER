@@ -78,7 +78,7 @@ Scarica `index.html` e aprilo in un browser. Quasi tutto funziona senza Internet
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Le librerie di terze parti incluse nel file mantengono le proprie licenze (ad esempio il generatore di codici QR di Kazuhiko Arase, MIT).
+Apache-2.0 — vedi il file `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Le librerie di terze parti incluse nel file mantengono le proprie licenze (ad esempio il generatore di codici QR di Kazuhiko Arase, Apache-2.0).
 
 ## Autore
 
