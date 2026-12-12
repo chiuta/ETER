@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "eter",
   "name": "ETER — Enciclopedia radioamatorului",
-  "version": "5.4.4",
-  "updated": "2026-11-30",
+  "version": "5.4.5",
+  "updated": "2026-12-13",
   "description": "Ghid complet, off-line, despre radioamatorism: coduri Q, Morse, benzi, antene, propagare, indicative, licențiere ANCOM și multe altele.",
   "egress": [],
   "permissions": [
@@ -21,8 +21,8 @@
   "storageKeys": [
     "eter-lang"
   ],
-  "sizeBytes": 2166239,
-  "sha256": "d56387612566939897fb8793b7e99ad260af1761f73e6d10002b8284549105f4",
+  "sizeBytes": 2168003,
+  "sha256": "d63d98a23243f55a036342372b90205b7cc703233320accd8faaddeb01d5f925",
   "csp": {
     "present": true,
     "directives": {
