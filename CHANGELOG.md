@@ -1,5 +1,10 @@
 # Jurnal de modificări — ETER
 
+## Unreleased (claude/improve-2026-12)
+
+- Nou: calculator W ⇄ dBm ⇄ dBW în §10 (punctul 05), bidirecțional, cu protecție la valori invalide; texte în 8 limbi (dicționarul `eter-i18n`). Test: `tests/power.test.mjs`.
+
+
 ## 5.4.5 — 2026-12-13
 
 - Reparație: după relicențiere, hash-ul CSP al scriptului principal nu mai corespundea și aplicația nu pornea; hash-urile CSP și `fff-info` au fost recalculate

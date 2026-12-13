@@ -21,8 +21,8 @@
   "storageKeys": [
     "eter-lang"
   ],
-  "sizeBytes": 2168003,
-  "sha256": "d63d98a23243f55a036342372b90205b7cc703233320accd8faaddeb01d5f925",
+  "sizeBytes": 2150610,
+  "sha256": "2f96197478ed2dde5087d5c1c068d91f96da913798274ea32d5132151bf1dfed",
   "csp": {
     "present": true,
     "directives": {
@@ -77,7 +77,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
