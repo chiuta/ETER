@@ -78,7 +78,7 @@ Descarrega `index.html` e abre-o num navegador. Quase tudo funciona sem internet
 
 ## Licença
 
-Apache-2.0 — ver o ficheiro `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). As bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças (por exemplo o gerador de códigos QR de Kazuhiko Arase, Apache-2.0).
+Apache-2.0 — ver o ficheiro `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). As bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças (por exemplo o gerador de códigos QR de Kazuhiko Arase, MIT).
 
 ## Autor
 

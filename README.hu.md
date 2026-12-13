@@ -78,7 +78,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. Szinte mind
 
 ## Licenc
 
-Apache-2.0 — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlba foglalt harmadik féltől származó könyvtárak megtartják saját licenceiket (például Kazuhiko Arase QR-kód-generátora, Apache-2.0).
+Apache-2.0 — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlba foglalt harmadik féltől származó könyvtárak megtartják saját licenceiket (például Kazuhiko Arase QR-kód-generátora, MIT).
 
 ## Szerző
 
