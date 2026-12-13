@@ -21,8 +21,8 @@
   "storageKeys": [
     "eter-lang"
   ],
-  "sizeBytes": 2168003,
-  "sha256": "d63d98a23243f55a036342372b90205b7cc703233320accd8faaddeb01d5f925",
+  "sizeBytes": 2167982,
+  "sha256": "dfad0c6d5604797b81f18e211d1a2336257a48e6e1ef75c6a844da8be9c6a186",
   "csp": {
     "present": true,
     "directives": {
