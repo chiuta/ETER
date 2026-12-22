@@ -21,13 +21,13 @@
   "storageKeys": [
     "eter-lang"
   ],
-  "sizeBytes": 2202036,
-  "sha256": "54e3b7c1d23608015b50f7eb57e48d890f9a92d9041e356bf5f88ba98cbcfe9b",
+  "sizeBytes": 2204474,
+  "sha256": "bf8563d4dabe2b525f2d9933362b6c37da17fd9c996ac228d7dbdb4e33a53758",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×13",
+      "script-src": "sha256×14",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "'self' data: blob:",
